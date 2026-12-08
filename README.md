@@ -40,7 +40,7 @@ Secondary research helped identify the importance of digital wellness and the ne
 
 ### 4.1 Problematic Smartphone Usage Among Students
 
-A 2023 systematic review examined problematic smartphone usage among university students. Across the studies included in the review, the findings highlighted the prevalence of problematic smartphone use and its associations with mental health, sleep quality and academic performance.
+A 2023 systematic review examined problematic smartphone usage among university students. The review highlighted the prevalence of problematic smartphone use and its associations with mental health, sleep quality and academic performance.
 
 **How this influenced MindPatch:** This research supported the inclusion of the Screen-Time Tracker, Mood Logger and AI Detox Planner to encourage awareness of digital habits and mindful breaks.
 
@@ -75,43 +75,43 @@ The following screenshots showcase the MindPatch mobile application prototype, i
 
 ### 5.1 Welcome Screen
 
-![MindPatch Welcome Screen](screenshots/130627-welcome.png)
+![MindPatch Welcome Screen](Screenshot%202026-12-07%20130627.png)
 
 ### 5.2 Dashboard
 
-![MindPatch Dashboard](screenshots/130717-dashboard.png)
+![MindPatch Dashboard](Screenshot%202026-12-07%20130717.png)
 
 ### 5.3 Mood Logger
 
-![MindPatch Mood Logger](screenshots/130752-mood-logger.png)
+![MindPatch Mood Logger](Screenshot%202026-12-07%20130752.png)
 
 ### 5.4 Screen-Time Tracker
 
-![MindPatch Screen-Time Tracker](screenshots/130821-screen-time.png)
+![MindPatch Screen-Time Tracker](Screenshot%202026-12-07%20130821.png)
 
 ### 5.5 AI Detox Planner
 
-![MindPatch AI Detox Planner](screenshots/130846-detox-plan.png)
+![MindPatch AI Detox Planner](Screenshot%202026-12-07%20130846.png)
 
 ### 5.6 Gratitude Journal
 
-![MindPatch Gratitude Journal](screenshots/130911-gratitude-journal.png)
+![MindPatch Gratitude Journal](Screenshot%202026-12-07%20130911.png)
 
 ### 5.7 Habit Tracker
 
-![MindPatch Habit Tracker](screenshots/130946-habit-tracker.png)
+![MindPatch Habit Tracker](Screenshot%202026-12-07%20130946.png)
 
 ### 5.8 Daily Wellness Suggestions
 
-![MindPatch Daily Wellness Suggestions](screenshots/131009-wellness-suggestions.png)
+![MindPatch Daily Wellness Suggestions](Screenshot%202026-12-07%20131009.png)
 
 ### 5.9 Notification Previews
 
-![MindPatch Notification Previews](screenshots/131731-notification-previews.png)
+![MindPatch Notification Previews](Screenshot%202026-12-07%20131731.png)
 
 ### 5.10 Additional Dashboard View
 
-![MindPatch Additional Dashboard View](screenshots/133923-dashboard-view.png)
+![MindPatch Additional Dashboard View](Screenshot%202026-12-07%20133923.png)
 
 ## 6. Figma Prototype
 
